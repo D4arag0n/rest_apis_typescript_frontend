@@ -1,0 +1,17 @@
+Agregando React Router
+>npm i react-router-dom
+!!En el archivo main.tsx se agregan las librerias correspondientes para usar las rutas
++Creamos un archivo en src/router.tsx, en esta carpeta va la configuración de las rutas 
++Creamos una carpeta y un archivo src/layouts/Layout.tsx
++Creamos una carpeta en src/views y dentro de esta carpeta el archivo Products.tsx
+
+==========Formularios=======
+
+
+========Conexion a Rest API
+Instalamos Axios
+>npm i axios
+
+=========Deployment
+Para el deployment creamos el siguiente archivo
+vercel.json
